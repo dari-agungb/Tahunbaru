@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Just for you, Eunola Girl</title>
+  <title>Happy New Year, Guys!</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Font Minimalis -->
@@ -125,7 +125,7 @@
     </button>
 
     <p id="lockNote" class="text-xs text-[#9ec4bc]/70 mt-4 font-light max-w-xs leading-relaxed">
-      Program ini terbuka otomatis tepat pada pukul 00:00 tanggal 1 Januari.
+      Program ini terbuka otomatis tepat pada pukul 00:00 tanggal 1 Januari. -Made by Agungb-
     </p>
 
     <!-- Tombol Preview / Buka Sekarang (selalu aktif & mudah diklik) -->
@@ -135,7 +135,7 @@
       class="relative z-40 mt-7 px-6 py-2.5 rounded-full text-[11px] sm:text-xs tracking-[0.16em] uppercase text-[#d8ece8] bg-[#1c4449]/75 hover:bg-[#275c63] border border-[#9ec4bc]/35 hover:border-[#d8ece8]/60 active:scale-95 transition-all duration-300 shadow-md cursor-pointer"
       style="pointer-events: auto;"
     >
-      Preview / Buka Sekarang
+      Buka Sekarang
     </button>
   </div>
 
@@ -148,14 +148,14 @@
       id="displaySubtitle"
       class="text-[10px] sm:text-[11px] tracking-[0.34em] uppercase text-[#b9dcd5]/80 mb-2.5 font-light opacity-0 translate-y-2 fade-line"
     >
-      Happy New Year
+      Happy New Year, Zahra!
     </p>
     <h2
       id="displayMessage"
       class="text-[18px] sm:text-[24px] md:text-[28px] font-light tracking-wide text-[#e2f2ee] message-glow max-w-xl leading-relaxed flex flex-col items-center gap-0.5"
     >
-      <span class="msg-line block opacity-0 translate-y-2 fade-line">Just for you,</span>
-      <span class="msg-line block opacity-0 translate-y-2 fade-line">Eunola Girl</span>
+      <span class="msg-line block opacity-0 translate-y-2 fade-line">Glad I got to know you this year</span>
+      <span class="msg-line block opacity-0 translate-y-2 fade-line">Hope this year treats you well!</span>
     </h2>
   </div>
 
@@ -198,7 +198,7 @@
   <!-- PANEL PENGATURAN KUSTOM -->
   <div
     id="settingsPanel"
-    class="hidden fixed top-16 right-4 z-40 w-[90vw] max-w-xs glass-panel rounded-2xl p-5 shadow-2xl text-sm text-[#d8ece8]"
+    class="hidden fixed top-16 right-4 z-40 w-[90vw] max-w-xs max-h-[82vh] overflow-y-auto glass-panel rounded-2xl p-5 shadow-2xl text-sm text-[#d8ece8]"
   >
     <div class="flex items-center justify-between mb-4">
       <h3 class="text-xs tracking-[0.2em] uppercase text-[#9ec4bc]">Kustomisasi</h3>
@@ -211,7 +211,7 @@
       <input
         id="inputSubtitle"
         type="text"
-        value="Happy New Year"
+        value="Happy New Year!"
         class="w-full rounded-xl bg-[#0b1d22]/90 border border-[#9ec4bc]/25 px-3 py-2 text-xs text-[#e8f5f2] focus:outline-none focus:border-[#7cc4b8]"
       />
     </div>
@@ -222,9 +222,52 @@
       <input
         id="inputMessage"
         type="text"
-        value="Just for you,\nEunola Girl"
+        value="Cheers to another year of memories\nWishing you all the best!"
         class="w-full rounded-xl bg-[#0b1d22]/90 border border-[#9ec4bc]/25 px-3 py-2 text-xs text-[#e8f5f2] focus:outline-none focus:border-[#7cc4b8]"
       />
+    </div>
+
+    <!-- Kirim ke WhatsApp -->
+    <div class="mb-4 pt-3 border-t border-[#9ec4bc]/15">
+      <div class="flex items-center justify-between mb-1">
+        <label for="inputWaNumber" class="block text-[11px] text-[#9ec4bc]/80">Nomor WhatsApp Tujuan</label>
+        <button id="syncWaFromMessageBtn" type="button" class="text-[10px] text-[#7cc4b8] hover:underline cursor-pointer">
+          Ambil dari teks
+        </button>
+      </div>
+      <input
+        id="inputWaNumber"
+        type="text"
+        value="6283829946361"
+        class="w-full rounded-xl bg-[#0b1d22]/90 border border-[#9ec4bc]/25 px-3 py-2 text-xs text-[#e8f5f2] tabular-nums focus:outline-none focus:border-[#7cc4b8] mb-2.5"
+      />
+
+      <label for="inputWaMessage" class="block text-[11px] text-[#9ec4bc]/80 mb-1">Pesan untuk Link WhatsApp</label>
+      <textarea
+        id="inputWaMessage"
+        rows="3"
+        class="w-full rounded-xl bg-[#0b1d22]/90 border border-[#9ec4bc]/25 px-3 py-2 text-xs text-[#e8f5f2] leading-relaxed focus:outline-none focus:border-[#7cc4b8] resize-none"
+      >Happy New Year, everyone! Cheers to another year of memories. Wishing you all the best!</textarea>
+
+      <div class="flex items-center gap-2 mt-2.5">
+        <a
+          id="sendWaLink"
+          href="https://wa.me/6283829946361"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex-1 text-center py-2 rounded-xl text-[11px] tracking-[0.1em] uppercase font-medium bg-[#25635d] hover:bg-[#2f7a73] text-[#eef9f7] transition"
+        >
+          Kirim ke WA
+        </a>
+        <button
+          id="copyWaTextBtn"
+          type="button"
+          class="px-3 py-2 rounded-xl text-[11px] bg-[#1c4449] hover:bg-[#275c63] text-[#d8ece8] transition cursor-pointer"
+        >
+          Salin
+        </button>
+      </div>
+      <p id="waStatusText" class="text-[10px] text-[#9ec4bc]/65 mt-1.5">Link otomatis menyertakan halaman ini.</p>
     </div>
 
     <!-- Unggah Lagu -->
@@ -236,7 +279,10 @@
         accept="audio/*"
         class="block w-full text-[11px] text-[#b9dcd5] file:mr-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-[11px] file:bg-[#1c4449] file:text-[#e8f5f2] hover:file:bg-[#275c63] cursor-pointer"
       />
-      <p id="audioStatusText" class="text-[10px] text-[#9ec4bc]/65 mt-1">Menggunakan melodi chime lembut bawaan</p>
+      <p id="audioStatusText" class="text-[10px] text-[#9ec4bc]/65 mt-1">Menggunakan lagu bawaan: web.mp3</p>
+      <button id="resetAudioBtn" type="button" class="hidden text-[10px] text-[#9ec4bc] underline mt-1 cursor-pointer">
+        Kembali ke lagu bawaan (web.mp3)
+      </button>
 
       <div class="flex items-center gap-2 mt-2">
         <span class="text-[10px] text-[#9ec4bc]/80">Volume</span>
@@ -270,8 +316,8 @@
     </div>
   </div>
 
-  <!-- Audio HTML5 untuk lagu kustom -->
-  <audio id="customAudio" loop></audio>
+  <!-- Audio HTML5 bawaan (web.mp3) & juga dipakai untuk lagu upload manual -->
+  <audio id="customAudio" src="web.mp3" loop preload="auto"></audio>
 
   <script>
     document.addEventListener('DOMContentLoaded', () => {
@@ -306,8 +352,15 @@
       const settingsPanel = document.getElementById('settingsPanel');
       const inputSubtitle = document.getElementById('inputSubtitle');
       const inputMessage = document.getElementById('inputMessage');
+      const inputWaNumber = document.getElementById('inputWaNumber');
+      const inputWaMessage = document.getElementById('inputWaMessage');
+      const syncWaFromMessageBtn = document.getElementById('syncWaFromMessageBtn');
+      const sendWaLink = document.getElementById('sendWaLink');
+      const copyWaTextBtn = document.getElementById('copyWaTextBtn');
+      const waStatusText = document.getElementById('waStatusText');
       const audioFileInput = document.getElementById('audioFileInput');
       const audioStatusText = document.getElementById('audioStatusText');
+      const resetAudioBtn = document.getElementById('resetAudioBtn');
       const volumeSlider = document.getElementById('volumeSlider');
       const bgFileInput = document.getElementById('bgFileInput');
       const customBgOverlay = document.getElementById('customBgOverlay');
@@ -335,7 +388,7 @@
 
       /**
        * ================================================================
-       * 2. HELPER WARNA & TIMEOUT
+       * 2. HELPER WARNA, TIMEOUT & WHATSAPP
        * ================================================================
        */
       function hexToRgba(hex, alpha) {
@@ -357,6 +410,34 @@
         pendingTimeouts = [];
       }
 
+      function sanitizeWaPhone(raw) {
+        const digits = (raw || '').replace(/\D/g, '');
+        if (!digits) return '6283829946361';
+        if (digits.startsWith('0')) return '62' + digits.slice(1);
+        return digits;
+      }
+
+      function getShareUrl() {
+        const current = window.location.href;
+        if (current.startsWith('http://') || current.startsWith('https://')) {
+          return current;
+        }
+        return 'https://dari-agungb.github.io/forZahra/';
+      }
+
+      function buildComposedWaText() {
+        const msg = (inputWaMessage.value || '').trim();
+        const url = getShareUrl();
+        return msg ? `${msg}\n${url}` : url;
+      }
+
+      function updateWaLink() {
+        const phone = sanitizeWaPhone(inputWaNumber.value);
+        const text = buildComposedWaText();
+        sendWaLink.href = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+        waStatusText.textContent = `Tujuan: +${phone} · Link otomatis disertakan.`;
+      }
+
       /**
        * ================================================================
        * 3. GEOMETRI LATAR (BINTANG, KOTA, PEPOHONAN, AWAN)
@@ -372,7 +453,6 @@
         cityBuildings.length = 0;
         trees.length = 0;
 
-        // Bintang halus di langit malam
         for (let i = 0; i < 48; i++) {
           stars.push({
             x: Math.random() * width,
@@ -382,7 +462,6 @@
           });
         }
 
-        // Siluet kota dengan jendela lampu hangat kecil
         let x = 0;
         while (x < width) {
           const bw = Math.random() * 34 + 16;
@@ -393,13 +472,16 @@
 
           for (let r = 1; r < rows; r++) {
             for (let c = 0; c < cols; c++) {
-              if (Math.random() < 0.28) {
+              if (Math.random() < 0.34) {
                 windows.push({
                   rx: c * 6 + 3,
                   ry: r * 8 + 3,
-                  color: Math.random() < 0.65
-                    ? 'rgba(245, 224, 172, 0.55)'
-                    : 'rgba(176, 226, 220, 0.42)'
+                  baseAlpha: 0.35 + Math.random() * 0.45,
+                  twinkleSpeed: 0.0008 + Math.random() * 0.0022,
+                  twinkleOffset: Math.random() * Math.PI * 2,
+                  r: 255,
+                  g: 215 + Math.floor(Math.random() * 25),
+                  b: 120 + Math.floor(Math.random() * 45)
                 });
               }
             }
@@ -408,7 +490,6 @@
           x += bw - Math.random() * 4;
         }
 
-        // Barisan pepohonan gelap di depan siluet kota
         let tx = -10;
         while (tx < width + 20) {
           trees.push({
@@ -482,12 +563,12 @@
        * ================================================================
        */
       const FIREWORK_PALETTES = [
-        ['#8ef0e0', '#4fc4b4', '#dcfaf5'], // Teal
-        ['#c9b3eb', '#9b7fd1', '#efe8fa'], // Ungu Lavender
-        ['#f7d996', '#e8ba68', '#fff4d6'], // Emas Hangat
-        ['#f5a4a0', '#de7878', '#fce4e2'], // Peach / Coral
-        ['#f2f6f8', '#cbdce2', '#ffffff'], // Putih Perak
-        ['#94d8f7', '#5eb8e0', '#e3f5fd']  // Biru Langit
+        ['#8ef0e0', '#4fc4b4', '#dcfaf5'],
+        ['#c9b3eb', '#9b7fd1', '#efe8fa'],
+        ['#f7d996', '#e8ba68', '#fff4d6'],
+        ['#f5a4a0', '#de7878', '#fce4e2'],
+        ['#f2f6f8', '#cbdce2', '#ffffff'],
+        ['#94d8f7', '#5eb8e0', '#e3f5fd']
       ];
 
       const HANABI_TYPES = ['chrysanthemum', 'peony', 'willow', 'multiring'];
@@ -548,7 +629,6 @@
         const { x, y, palette, type, isGrand } = rocket;
 
         if (isGrand) {
-          // Ledakan Pembuka Raksasa (Yonshakudama)
           activeGlows.push({
             x,
             y,
@@ -572,7 +652,6 @@
             });
           }
 
-          // Cincin konsentris tengah (teal pearl)
           const midCount = 72;
           for (let i = 0; i < midCount; i++) {
             const angle = (Math.PI * 2 * i) / midCount;
@@ -585,7 +664,6 @@
             });
           }
 
-          // Untaian willow keemasan yang jatuh lambat
           const willowCount = 68;
           for (let i = 0; i < willowCount; i++) {
             const angle = Math.random() * Math.PI * 2;
@@ -599,13 +677,11 @@
             });
           }
 
-          // Munculkan teks ucapan bertahap setelah ledakan pembuka
           if (isShowActive && !messageShown) {
             messageShown = true;
             revealMessageStaggered();
           }
 
-          // Mulai gelombang Hanabi Matsuri meriah setelah jeda singkat
           scheduleTimeout(() => {
             if (isShowActive) {
               festivalWaveStarted = true;
@@ -616,7 +692,6 @@
           return;
         }
 
-        // Kembang api sedang bervariasi
         const baseSpeed = 2.0 + Math.random() * 1.9;
         activeGlows.push({
           x,
@@ -672,7 +747,6 @@
             });
           }
         } else {
-          // Peony
           const count = 52 + Math.floor(Math.random() * 26);
           for (let i = 0; i < count; i++) {
             const angle = Math.random() * Math.PI * 2;
@@ -726,7 +800,6 @@
           }
         }
 
-        // Cahaya pendar ledakan di langit
         for (let i = activeGlows.length - 1; i >= 0; i--) {
           const g = activeGlows[i];
           const grad = ctx.createRadialGradient(g.x, g.y, 2, g.x, g.y, g.radius);
@@ -741,7 +814,6 @@
           if (g.alpha <= 0) activeGlows.splice(i, 1);
         }
 
-        // Roket yang meluncur ke atas
         for (let i = rockets.length - 1; i >= 0; i--) {
           const r = rockets[i];
           r.trail.push({ x: r.x, y: r.y });
@@ -772,7 +844,6 @@
           }
         }
 
-        // Partikel ledakan
         const nowTime = performance.now();
         for (let i = particles.length - 1; i >= 0; i--) {
           const p = particles[i];
@@ -825,12 +896,20 @@
        * ================================================================
        */
       function drawCityAndTrees() {
+        const nowTime = performance.now();
+
         for (const b of cityBuildings) {
           ctx.fillStyle = '#0e2024';
           ctx.fillRect(b.x, horizonY - b.h + 24, b.w, b.h + (riverTopY - horizonY));
 
           for (const win of b.windows) {
-            ctx.fillStyle = win.color;
+            const wave = Math.sin(nowTime * win.twinkleSpeed + win.twinkleOffset);
+            const alpha = Math.max(0.08, Math.min(0.95, win.baseAlpha + wave * 0.28));
+
+            ctx.fillStyle = `rgba(${win.r}, ${win.g}, ${win.b}, ${alpha * 0.28})`;
+            ctx.fillRect(b.x + win.rx - 1, horizonY - b.h + 24 + win.ry - 1, 4.2, 5);
+
+            ctx.fillStyle = `rgba(${win.r}, ${win.g}, ${win.b}, ${alpha})`;
             ctx.fillRect(b.x + win.rx, horizonY - b.h + 24 + win.ry, 2.2, 3);
           }
         }
@@ -860,7 +939,6 @@
         ctx.fillStyle = riverGrad;
         ctx.fillRect(0, riverTopY, width, riverHeight);
 
-        // Kilau air sangat tenang tanpa ombak berat
         ctx.fillStyle = 'rgba(138, 202, 198, 0.05)';
         for (let i = 0; i < 16; i++) {
           const y = riverTopY + ((i / 16) * riverHeight);
@@ -870,7 +948,6 @@
           ctx.fillRect(bx, y, bandW, 1.5);
         }
 
-        // Pantulan lembut kembang api di permukaan sungai
         for (const g of activeGlows) {
           const distFromHorizon = Math.max(0, riverTopY - g.y);
           const reflectY = riverTopY + distFromHorizon * 0.42;
@@ -899,7 +976,6 @@
 
         ctx.save();
 
-        // Karakter kiri (rambut merah muda lembut)
         const lx = centerX - 42 * scale;
         ctx.fillStyle = '#091417';
         ctx.beginPath();
@@ -919,7 +995,6 @@
         ctx.arc(lx, baseY - 105 * scale, 10 * scale, Math.PI, Math.PI * 2);
         ctx.fill();
 
-        // Karakter kanan (rambut hitam)
         const rx = centerX + 46 * scale;
         ctx.fillStyle = '#081114';
         ctx.fillRect(rx - 12 * scale, baseY - 46 * scale, 24 * scale, 46 * scale);
@@ -974,7 +1049,6 @@
         requestAnimationFrame(render);
       }
 
-      // Klik/sentuh area langit untuk meluncurkan kembang api tambahan
       canvas.addEventListener('click', (e) => {
         if (!isShowActive) return;
         if (e.clientY < riverTopY) {
@@ -1016,14 +1090,12 @@
         hideMessageInstant();
         renderMessageLines(inputMessage.value);
 
-        // 1. Subjudul muncul perlahan lebih dulu
         messageTimers.push(setTimeout(() => {
           if (!isShowActive) return;
           displaySubtitle.style.opacity = '1';
           displaySubtitle.style.transform = 'translateY(0)';
         }, 700));
 
-        // 2. Kalimat utama muncul per baris satu per satu
         const lineSpans = displayMessage.querySelectorAll('.msg-line');
         lineSpans.forEach((span, index) => {
           messageTimers.push(setTimeout(() => {
@@ -1036,12 +1108,14 @@
 
       /**
        * ================================================================
-       * 10. AUDIO ENGINE (Lagu MP3 Kustom + Chime Web Audio API Aman)
+       * 10. AUDIO ENGINE (Bawaan web.mp3 + Upload Manual + Fallback Chime)
        * ================================================================
        */
+      const DEFAULT_AUDIO_SRC = 'web.mp3';
+      let uploadedAudioUrl = null;
       let audioCtx = null;
       let chimeInterval = null;
-      let hasCustomAudio = false;
+      let hasCustomAudio = true;
       let isAudioPlaying = false;
       const MELODY_NOTES = [261.63, 329.63, 392.00, 493.88, 392.00, 329.63, 293.66, 349.23];
       let melodyStep = 0;
@@ -1082,6 +1156,19 @@
         }
       }
 
+      function startFallbackChime() {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) audioCtx = new AudioContextClass();
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => {});
+        }
+        if (!chimeInterval) {
+          playSoftChime();
+          chimeInterval = setInterval(playSoftChime, 2200);
+        }
+      }
+
       function stopChime() {
         if (chimeInterval) {
           clearInterval(chimeInterval);
@@ -1092,23 +1179,30 @@
       function startAudio() {
         try {
           if (hasCustomAudio) {
-            customAudio.volume = parseFloat(volumeSlider.value);
-            customAudio.play().catch(() => {});
-            stopChime();
-          } else {
-            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-            if (AudioContextClass) {
-              if (!audioCtx) audioCtx = new AudioContextClass();
-              if (audioCtx.state === 'suspended') {
-                audioCtx.resume().catch(() => {});
-              }
-              if (!chimeInterval) {
-                playSoftChime();
-                chimeInterval = setInterval(playSoftChime, 2200);
-              }
+            const targetSrc = uploadedAudioUrl || DEFAULT_AUDIO_SRC;
+            if (customAudio.getAttribute('src') !== targetSrc) {
+              customAudio.setAttribute('src', targetSrc);
+              customAudio.load();
             }
+            customAudio.volume = parseFloat(volumeSlider.value);
+            stopChime();
+            const playPromise = customAudio.play();
+            if (playPromise !== undefined) {
+              playPromise
+                .then(() => {
+                  isAudioPlaying = true;
+                  updateAudioIcons();
+                })
+                .catch(() => {
+                  startFallbackChime();
+                  isAudioPlaying = true;
+                  updateAudioIcons();
+                });
+            }
+          } else {
+            startFallbackChime();
+            isAudioPlaying = true;
           }
-          isAudioPlaying = true;
         } catch (err) {
           isAudioPlaying = false;
         }
@@ -1192,19 +1286,15 @@
 
         hideMessageInstant();
 
-        // Sembunyikan layar countdown dengan transisi halus
         countdownScreen.style.opacity = '0';
         countdownScreen.style.pointerEvents = 'none';
         countdownScreen.style.visibility = 'hidden';
 
-        // Tampilkan tombol audio & pengaturan
         topControls.style.opacity = '1';
         topControls.style.pointerEvents = 'auto';
 
-        // Nyalakan audio (aman dalam try-catch)
         startAudio();
 
-        // Luncurkan 1 kembang api raksasa pembuka (Yonshakudama)
         scheduleTimeout(() => {
           if (isShowActive && !grandShellLaunched) {
             grandShellLaunched = true;
@@ -1215,17 +1305,15 @@
 
       /**
        * ================================================================
-       * 12. EVENT LISTENERS (TOMBOL & PENGATURAN)
+       * 12. EVENT LISTENERS (TOMBOL, PENGATURAN & WHATSAPP)
        * ================================================================
        */
-      // Tombol Preview / Buka Sekarang langsung membuka adegan kembang api
       previewUnlockBtn.addEventListener('click', (e) => {
         e.preventDefault();
         e.stopPropagation();
         startFestivalShow();
       });
 
-      // Tombol Masuk ke Festival (aktif setelah 00:00)
       enterBtn.addEventListener('click', (e) => {
         e.preventDefault();
         e.stopPropagation();
@@ -1238,6 +1326,7 @@
       });
 
       settingsBtn.addEventListener('click', () => {
+        updateWaLink();
         settingsPanel.classList.toggle('hidden');
       });
 
@@ -1259,12 +1348,48 @@
         }
       });
 
+      inputWaNumber.addEventListener('input', updateWaLink);
+      inputWaMessage.addEventListener('input', updateWaLink);
+
+      syncWaFromMessageBtn.addEventListener('click', () => {
+        const sub = (inputSubtitle.value || '').trim();
+        const main = (inputMessage.value || '').replace(/\\n/g, ' ').trim();
+        inputWaMessage.value = [sub, main].filter(Boolean).join(' — ');
+        updateWaLink();
+        waStatusText.textContent = 'Pesan disinkronkan dari Subjudul & Kalimat Utama.';
+      });
+
+      copyWaTextBtn.addEventListener('click', () => {
+        const text = buildComposedWaText();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            waStatusText.textContent = 'Pesan & link berhasil disalin.';
+          }).catch(() => {
+            waStatusText.textContent = 'Gagal menyalin otomatis.';
+          });
+        }
+      });
+
       audioFileInput.addEventListener('change', (e) => {
         const file = e.target.files[0];
         if (!file) return;
-        customAudio.src = URL.createObjectURL(file);
+        if (uploadedAudioUrl) URL.revokeObjectURL(uploadedAudioUrl);
+        uploadedAudioUrl = URL.createObjectURL(file);
         hasCustomAudio = true;
         audioStatusText.textContent = `Dipilih: ${file.name}`;
+        resetAudioBtn.classList.remove('hidden');
+        if (isShowActive) startAudio();
+      });
+
+      resetAudioBtn.addEventListener('click', () => {
+        if (uploadedAudioUrl) {
+          URL.revokeObjectURL(uploadedAudioUrl);
+          uploadedAudioUrl = null;
+        }
+        audioFileInput.value = '';
+        hasCustomAudio = true;
+        audioStatusText.textContent = 'Menggunakan lagu bawaan: web.mp3';
+        resetAudioBtn.classList.add('hidden');
         if (isShowActive) startAudio();
       });
 
@@ -1316,6 +1441,7 @@
        */
       resize();
       renderMessageLines(inputMessage.value);
+      updateWaLink();
       updateCountdown();
       setInterval(updateCountdown, 1000);
       render();
